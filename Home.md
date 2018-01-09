@@ -3,6 +3,7 @@
 ## Descriptor Tab:
 ### Input: 
 Variable File (.txt file): this should contain the description of each variable of the dataset. An example variable file would be the “Variable_Label.txt” provided. 
+
 Format:
 The .txt file can have comments. The .txt file should only have one variable per line and should follow the format: 
 
@@ -19,6 +20,7 @@ The .txt file can have comments. The .txt file should only have one variable per
 `<variablen> = “<variablen description>”`
     
 Values File (.txt file): this should contain the description of each value for every variable in the dataset. An example variable file would be the “Values_Label.txt” provided.
+
 Format:
 The .txt file can also contain comments. For every variable having k values, the .txt file should follow the format (should only have one entry per line):
 
